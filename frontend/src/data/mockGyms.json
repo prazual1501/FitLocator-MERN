@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "name": "Iron Forge Fitness",
+    "location": "Downtown Metro",
+    "price": 45,
+    "rating": 4.8,
+    "facilities": ["Cardio", "Free Weights", "Sauna", "24/7 Access"],
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=800",
+    "timings": "24/7",
+    "rules": "Bring own towel, re-rack weights.",
+    "description": "Premium fitness center in the heart of downtown with state-of-the-art equipment."
+  },
+  {
+    "id": "2",
+    "name": "Zenith Wellness",
+    "location": "Westside Suburbs",
+    "price": 60,
+    "rating": 4.9,
+    "facilities": ["Pool", "Yoga Studio", "Personal Trainers", "Spa"],
+    "image": "https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&q=80&w=800",
+    "timings": "5:00 AM - 11:00 PM",
+    "rules": "No outdoor shoes inside studios.",
+    "description": "A holistic approach to fitness and mindfulness."
+  },
+  {
+    "id": "3",
+    "name": "Grit & Grind Gym",
+    "location": "East End",
+    "price": 25,
+    "rating": 4.2,
+    "facilities": ["Powerlifting", "CrossFit", "Heavy Bags"],
+    "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&q=80&w=800",
+    "timings": "6:00 AM - 10:00 PM",
+    "rules": "Chalk allowed. Drop weights responsibly.",
+    "description": "No frills, just heavy lifting and hard work."
+  },
+  {
+    "id": "4",
+    "name": "Elevate Studio",
+    "location": "Uptown",
+    "price": 85,
+    "rating": 4.6,
+    "facilities": ["Pilates", "Cycling", "Smoothie Bar", "Luxury Showers"],
+    "image": "https://images.unsplash.com/photo-1593079831268-3381b0a5e46c?auto=format&fit=crop&q=80&w=800",
+    "timings": "7:00 AM - 9:00 PM",
+    "rules": "Classes start exactly on time. No late entries.",
+    "description": "Boutique fitness experience tailored to your lifestyle."
+  }
+]

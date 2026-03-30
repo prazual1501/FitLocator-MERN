@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f97316;
+  --color-primary-focus: #ea580c;
+  --color-dark: #121212;
+  --color-darker: #0a0a0a;
+  --color-card: #1e1e1e;
+  --color-border: #2e2e2e;
+  
+  --color-text-main: #f3f4f6;
+  --color-text-muted: #9ca3af;
+}
+
+body {
+  background-color: var(--color-darker);
+  color: var(--color-text-main);
+}
